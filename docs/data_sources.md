@@ -59,6 +59,13 @@ so the first download may take time; later runs use the cache.
 Typical Linux paths are under `~/.cache/`; macOS under `~/Library/Caches/`;
 Windows under `%LOCALAPPDATA%`.
 
+## Ready-to-use example city assets
+
+Prepared Shanghai and Singapore datasets (3-D buildings, roads, random OD
+spreadsheets) are available at
+[github.com/QHS2020/assets_uam4dtrafficflow](https://github.com/QHS2020/assets_uam4dtrafficflow).
+See [Example City Assets](assets.md) for file schemas and plugin usage.
+
 ## Licensing and attribution
 
 - OpenStreetMap data © OpenStreetMap contributors, **ODbL**.

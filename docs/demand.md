@@ -83,6 +83,19 @@ applied automatically.
 - Points are transformed from the map canvas CRS to WGS84.
 - The table can be edited; rows can be removed or cleared.
 
+## OD markers on the map
+
+After loading a demand file, generating random demand, or picking OD pairs on the map,
+the plugin plots the ODs on the QGIS map as two memory layers:
+
+- **UAM OD origins** — green circle markers (fields `pair_id`, `lon`, `lat`);
+- **UAM OD destinations** — red triangle markers (fields `pair_id`, `lon`, `lat`).
+
+Markers are deduplicated per unique OD pair across hourly rows and are replaced
+when the demand changes. Clearing map-selected demand removes the markers.
+After random OD generation, an information popup confirms that the ODs are shown
+on the map in the main QGIS window and identifies the two marker layers.
+
 ## Verification
 
 Click **Verify demand**. Checks:

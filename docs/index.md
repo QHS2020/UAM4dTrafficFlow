@@ -14,6 +14,7 @@ installation
 quickstart
 demand
 data_sources
+assets
 visualization
 network
 ```
