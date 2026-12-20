@@ -9,15 +9,18 @@ with a fast Eikonal-based method, and the space-time grid is **obstacle-aware** 
 buildings and terrain are treated as impenetrable cells (via a validity mask), so
 traffic naturally routes around them.
 
-## Example datasets
+## Assets
 
-Ready-to-use example data for **Shanghai** and **Singapore** (3-D buildings,
-road networks and randomly generated OD demand spreadsheets) are available at:
+Ready-to-use example city assets for **Shanghai** and **Singapore** (3-D
+buildings, road networks, and randomly generated OD demand spreadsheets) are
+available at:
 
-**https://github.com/QHS2020/assets_uam4dtrafficflow**
+- **Repository:** https://github.com/QHS2020/assets_uam4dtrafficflow
+- **Shanghai assets:** https://github.com/QHS2020/assets_uam4dtrafficflow/tree/main/shanghai
+- **Singapore assets:** https://github.com/QHS2020/assets_uam4dtrafficflow/tree/main/singapore
 
-See the documentation page [Example City Assets](docs/assets.md) for schemas and
-usage instructions.
+See the documentation page [Example City Assets](docs/assets.md) for schemas,
+data sources, and usage instructions in the QGIS plugin.
 
 ## Paper
 
