@@ -46,6 +46,20 @@ license
   - result export as NPZ, CSV, GeoJSON/GeoPackage, GeoTIFF and GraphML.
 - Cross-platform download caching and proxy auto-detection.
 
+## Example city assets
+
+Ready-to-use example datasets for **Shanghai** and **Singapore** are provided
+in a separate public repository:
+
+**https://github.com/QHS2020/assets_uam4dtrafficflow**
+
+Each city folder contains 3-D building footprints with a usable `height_m`
+field, road network lines, and a randomly generated 7-OD-pair demand
+spreadsheet (24-hour `urban_typical` profile, near-road sampling). The
+datasets are ready to load in the plugin's building, road and CSV/Excel demand
+inputs. See [Example City Assets](assets.md) for the file layout, schemas,
+city bounding boxes, target CRS values, and step-by-step usage.
+
 ## Requirements at a glance
 
 - QGIS **3.34–3.99** (plugin tested with QGIS 3.34)
